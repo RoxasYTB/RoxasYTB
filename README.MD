@@ -171,24 +171,6 @@ me.details();
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" />
 
-<h2>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="16" /> &nbsp;For Recruiters
-</h2>
-
-Mon profil GitHub est utilisé comme un véritable **outil de versionning professionnel**,
-et non comme un simple espace de stockage ou "FTP".
-
-> [!WARNING]
-> Les projets les plus avancés et complexes sont volontairement privés afin de protéger la propriété intellectuelle
-> et éviter toute appropriation commerciale non autorisée.
-
-Je reste cependant **entièrement disponible pour un entretien technique** durant lequel je pourrai présenter et démontrer mes réalisations privées,
-afin de témoigner concrètement de mes compétences et de la qualité de mon travail.
-
-Je précise également que le code public est ancien et n'est pas représentatif de la qualité ni de la complexité des projets privés sur lesquels je travaille quotidiennement.
-
-<br/>
-
 <div align="center">
 
 <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Speech%20Balloon.png" width="12" /> Random Dev Quote</h3>
